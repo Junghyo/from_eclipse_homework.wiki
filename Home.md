@@ -10,6 +10,7 @@
    3. Branch Condition  / 조건에 따라 다른 Branch로 이동 (Skip Page)
    4. 각 Branch(4가지)에 따른 링크 연결
 
+***
 # VIEW 
 * ### VIEW 1
    1. 문항 내에서 소분류 후 하나의 분류를 모두 작성 후 다음 주제 입력 가능 / 활성화 - 비활성화 기능
